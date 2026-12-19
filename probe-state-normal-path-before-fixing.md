@@ -25,7 +25,7 @@ the window each leaves, and say which are normal operation. If none is, the
 question is whether to refuse the state with a named remedy, not how to merge
 it. Put that fork to my human partner before the first commit.
 
-The same listing bounds the refusal. My human partner: "I don't want to support
+The same listing bounds the refusal. My human partner does not "want to support
 all possible weird git state, only the common ones … find a condition to
 failsafe on, instead of piling up ever more esoterical special cases". The
 condition must miss every state normal operation leaves, shown by fixtures that
